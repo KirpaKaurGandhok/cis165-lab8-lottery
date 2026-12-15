@@ -8,14 +8,15 @@
 I plan to create two five-element integer arrays called winningDigits and player. I will use a loop and rand() % 10 to generate five random digits between 0 and 9. I will then ask the user to enter five digits and store them in player using a loop. Next, I will compare corresponding positions in both arrays and count the matches. Finally, I will display both arrays and the total number of matches.
 
 ## Testing the Program
-| Program and test | Values used | Expected results | Actual results | Match or correction |
-|---|---|---|---|---|
-| Fixed winning — different positions | Winning: [7, 4, 9, 1, 3]; Player: [4, 2, 9, 7, 3] | 2 matches | 2 matches | Match |
-| Fixed winning — all matching | Winning: [7, 4, 9, 1, 3]; Player: [7, 4, 9, 1, 3] | 5 matches | 5 matches | Match |
-| Fixed winning — no matching | Winning: [7, 4, 9, 1, 3]; Player: [0, 0, 0, 0, 0] | 0 matches | 0 matches | Match |
-| Fixed winning — repeated digits | Winning: [1, 1, 2, 2, 3]; Player: [1, 2, 2, 3, 3] | 3 matches | 3 matches | Match |
-| Additional fixed-array test | Winning: [2, 5, 7, 8, 9]; Player: [2, 4, 7, 6, 9] | 3 matches | 3 matches | Match |
-| Final random-generation run | Random winning digits and player input | Count same-position matches | To be recorded | Pending |
+
+| Test / data | Expected result | Actual result | Match or correction |
+|---|---|---|---|
+| Fixed winning [7,4,9,1,3]; player [4,2,9,7,3] | 2 matches. | 2 matches. | Match |
+| Same fixed winning array; player [7,4,9,1,3] | 5 matches. | 5 matches. | Match |
+| Same fixed winning array; player [0,0,0,0,0] | 0 matches. | 0 matches. | Match |
+| Fixed winning [1,1,2,2,3]; player [1,2,2,3,3] | 3 matches; repeated digits are compared by position. | 3 matches. | Match |
+| Additional fixed-array test: Winning [2,5,7,8,9]; player [2,4,7,6,9] | 3 matches. Positions 1, 3, and 5 match. | 3 matches. | Match |
+| Final random-generation run | Winning digits between 0 and 9; manually verify same-position matches. | Winning: [3, 8, 1, 6, 4]; Player: [3, 2, 1, 9, 4]; 3 matches. | Match |
 
 ## Explaining My Code
 
