@@ -10,11 +10,11 @@ I plan to create two five-element integer arrays called winningDigits and player
 ## Testing the Program
 | Program and test | Values used | Expected results | Actual results | Match or correction |
 |---|---|---|---|---|
-| Fixed winning — different positions | Winning: [7, 4, 9, 1, 3]; Player: [4, 2, 9, 7, 3] | 2 matches | To be recorded | Pending |
-| Fixed winning — all matching | Winning: [7, 4, 9, 1, 3]; Player: [7, 4, 9, 1, 3] | 5 matches | To be recorded | Pending |
-| Fixed winning — no matching | Winning: [7, 4, 9, 1, 3]; Player: [0, 0, 0, 0, 0] | 0 matches | To be recorded | Pending |
-| Fixed winning — repeated digits | Winning: [1, 1, 2, 2, 3]; Player: [1, 2, 2, 3, 3] | 3 matches | To be recorded | Pending |
-| Additional fixed-array test | Winning: [2, 5, 7, 8, 9]; Player: [2, 4, 7, 6, 9] | 3 matches | To be recorded | Pending |
+| Fixed winning — different positions | Winning: [7, 4, 9, 1, 3]; Player: [4, 2, 9, 7, 3] | 2 matches | 2 matches | Match |
+| Fixed winning — all matching | Winning: [7, 4, 9, 1, 3]; Player: [7, 4, 9, 1, 3] | 5 matches | 5 matches | Match |
+| Fixed winning — no matching | Winning: [7, 4, 9, 1, 3]; Player: [0, 0, 0, 0, 0] | 0 matches | 0 matches | Match |
+| Fixed winning — repeated digits | Winning: [1, 1, 2, 2, 3]; Player: [1, 2, 2, 3, 3] | 3 matches | 3 matches | Match |
+| Additional fixed-array test | Winning: [2, 5, 7, 8, 9]; Player: [2, 4, 7, 6, 9] | 3 matches | 3 matches | Match |
 | Final random-generation run | Random winning digits and player input | Count same-position matches | To be recorded | Pending |
 
 ## Explaining My Code
